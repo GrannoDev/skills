@@ -10,6 +10,12 @@ What changed. Name tests and their results; state any unverified behavior. Note 
 
 **Independent verification:** Identify the verifying agent and report its pass/fail or blocked result, interface, steps, expected and observed results, and evidence. Never mark the work complete without a pass on the final implementation.
 
+**Codex review:** With `--review`, state the review rounds, fixed findings, and rejected findings with the reason. Otherwise, mark **Not applicable**.
+
+**Jira status:** With `--task`, state the ticket's current column and each transition made. Link the test comment. If it is not yet in "Ready for deployment", say why. Otherwise, mark **Not applicable**.
+
+**Merge:** State the commit SHAs, the branch merged into the default branch, the remote it was pushed to, and whether the worktree and branch were removed. If the merge or push is blocked, say why.
+
 **Cleanup:** State whether temporary test resources were removed; identify any retained artifacts or blocked cleanup.
 
 ## Where
