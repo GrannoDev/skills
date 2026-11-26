@@ -2,6 +2,9 @@
 
 Keep the summary short and readable. Use these headings in order; mark inapplicable items **Not applicable** and blocked items **Unavailable** with the reason.
 
+## Status
+One line per repository touched: the repository, its default branch and commit SHA, pushed or not pushed, and with `--task` the ticket's Jira column. If the work is not merged, say so here.
+
 ## Why
 One sentence on the problem or goal.
 
