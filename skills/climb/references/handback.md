@@ -9,7 +9,7 @@ One line per repository touched: the repository, its default branch and commit S
 One sentence on the problem or goal.
 
 ## What
-What changed. Name tests and their results; state any unverified behavior. Note if bundled deslop was used.
+What changed. State the size: files and lines changed, and each new table, migration or API field. Name tests and their results; state any unverified behavior. Note if bundled deslop was used.
 
 **Independent verification:** Identify the verifying agent and report its pass/fail or blocked result, interface, steps, expected and observed results, and evidence. Never mark the work complete without a pass on the final implementation.
 
